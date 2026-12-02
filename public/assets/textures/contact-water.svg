@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900">
+  <defs>
+    <radialGradient id="water" cx="51%" cy="48%" r="78%">
+      <stop offset="0" stop-color="#15366f"/>
+      <stop offset=".22" stop-color="#101c30"/>
+      <stop offset=".58" stop-color="#070b14"/>
+      <stop offset="1" stop-color="#090b0c"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#78a5ff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#78a5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#water)"/>
+  <ellipse cx="720" cy="440" rx="520" ry="280" fill="url(#glow)"/>
+  <g fill="none" stroke="#eaf0fa" stroke-opacity=".12">
+    <ellipse cx="720" cy="450" rx="115" ry="54"/>
+    <ellipse cx="720" cy="450" rx="220" ry="104"/>
+    <ellipse cx="720" cy="450" rx="350" ry="166"/>
+    <ellipse cx="720" cy="450" rx="500" ry="238"/>
+  </g>
+</svg>

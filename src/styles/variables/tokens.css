@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@300..800&display=swap');
+
+:root {
+  color-scheme: dark;
+
+  --color-charcoal: #070b14;
+  --color-ivory: #eaf0fa;
+  --color-cream: #101c30;
+  --color-cobalt: #78a5ff;
+  --color-cobalt-deep: #15366f;
+  --color-muted: #a6b4ca;
+
+  --font-display: 'Shantell Sans', sans-serif;
+  --font-body: 'Shantell Sans', sans-serif;
+  --text-small: 0.875rem;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: clamp(2rem, 6vw, 6rem);
+
+  --radius-small: 0.25rem;
+  --radius-medium: 0.75rem;
+  --radius-large: 1.5rem;
+
+  --duration-fast: 160ms;
+  --duration-standard: 320ms;
+  --duration-slow: 700ms;
+
+  --z-base: 0;
+  --z-content: 10;
+  --z-overlay: 100;
+  --z-cursor: 200;
+}
