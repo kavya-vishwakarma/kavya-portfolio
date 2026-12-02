@@ -29,7 +29,7 @@ Set the Drive root ID, rotated service-account credentials, and admin login in `
 
 ## Content status
 
-Optimized WebP portraits are in `public/assets/images`; originals are preserved in `src/assets/source-images`. The transparent portrait is used in Hero; outdoor, seated, window, and side-profile photos are used in About, Experience, and Contact. Career titles and responsibilities, email, Instagram handle, and resume come from the supplied resume. The unredacted original resume is kept outside the project and is not included in the public build. Only publish a redacted resume after reviewing it for personal details.
+Optimized WebP portraits used by the site are in `public/assets/images`. Original source photos and private development prompts stay local and are excluded from the repository. The transparent portrait is used in Hero; outdoor, seated, window, and side-profile photos are used in About, Experience, and Contact. Career titles and responsibilities, email, Instagram handle, and resume come from the supplied resume. The unredacted original resume is kept outside the project and is not included in the public build. Only publish a redacted resume after reviewing it for personal details.
 
 ## Structure
 
